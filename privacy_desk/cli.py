@@ -40,6 +40,7 @@ import sys
 from typing import List, Optional
 
 from .model import BookingError, PrivacyError, WeekConfig
+from .corridor import run_corridor_demo
 from .scenarios import (
     replay_week1,
     replay_week2,
@@ -171,6 +172,12 @@ def cmd_demo(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_corridor_demo(args: argparse.Namespace) -> int:
+    blocks = [run.render() for run in run_corridor_demo()]
+    print("\n\n".join(blocks))
+    return 0
+
+
 # -- parser ----------------------------------------------------------------
 def build_parser() -> argparse.ArgumentParser:
     p = argparse.ArgumentParser(
@@ -218,6 +225,12 @@ def build_parser() -> argparse.ArgumentParser:
 
     dem = sub.add_parser("demo", help="run every worked scenario from the brief")
     dem.set_defaults(func=cmd_demo)
+
+    corridor = sub.add_parser(
+        "corridor-demo",
+        help="run corridor echo-box scheduling, privacy conflict and revocation replays",
+    )
+    corridor.set_defaults(func=cmd_corridor_demo)
 
     return p
 

@@ -1,0 +1,2296 @@
+[
+  {
+    "name": "corridor/schedule-shared-board",
+    "checks": {
+      "permit_signed_safe": true,
+      "s_drill_done_before_cell3": true,
+      "s_project_two_box_comparison": true,
+      "t_rescheduled_not_done": true,
+      "no_t_placement": true,
+      "both_boxes_removed_at_cell5": true,
+      "boxes_removed_before_board_lifted": true,
+      "board_kept_until_cell5": true,
+      "box_traces_include_outbound_and_removal": true,
+      "every_protected_household_has_two_values": true,
+      "derived": {}
+    },
+    "snapshot": {
+      "week": "ECHO-W1",
+      "public_history": [
+        {
+          "receipt_id": "SHARED-S-STICKER",
+          "week": "ECHO-W1",
+          "group": "S段同组外贴",
+          "constraint": {
+            "covers": [
+              "甲",
+              "乙"
+            ],
+            "kind": "exact",
+            "value": 1,
+            "lo": null,
+            "hi": null,
+            "label": "corridor:S段同组外贴"
+          },
+          "origin": "published",
+          "issued_at": "t0001",
+          "requested_exact": true,
+          "requester": "保护员/路段公共贴签",
+          "signature": "5e1287cc7ba6b5b3"
+        },
+        {
+          "receipt_id": "SHARED-S-SHELL-01",
+          "week": "ECHO-W1",
+          "group": "S段同组外贴",
+          "constraint": {
+            "covers": [
+              "甲",
+              "乙"
+            ],
+            "kind": "exact",
+            "value": 1,
+            "lo": null,
+            "hi": null,
+            "label": "corridor:S段同组外贴"
+          },
+          "origin": "published",
+          "issued_at": "t0002",
+          "requested_exact": true,
+          "requester": "保护员/设备外壳",
+          "signature": "367afecb39f920d0"
+        },
+        {
+          "receipt_id": "SHARED-S-SHELL-02",
+          "week": "ECHO-W1",
+          "group": "S段同组外贴",
+          "constraint": {
+            "covers": [
+              "甲",
+              "乙"
+            ],
+            "kind": "exact",
+            "value": 1,
+            "lo": null,
+            "hi": null,
+            "label": "corridor:S段同组外贴"
+          },
+          "origin": "published",
+          "issued_at": "t0003",
+          "requested_exact": true,
+          "requester": "保护员/设备外壳",
+          "signature": "43f7ef7aa37215a3"
+        }
+      ],
+      "admissions": {
+        "ADM-S-SHARED-BOARD": {
+          "admission_id": "ADM-S-SHARED-BOARD",
+          "segment": "S",
+          "scope": "S-BOARD-MOUNT",
+          "owner": "合作社公板管理",
+          "granted_cell": 1,
+          "valid_from_cell": 1,
+          "valid_until_cell": 5,
+          "signature": "964695c8c02ad616",
+          "revoked": false,
+          "revocation_reason": "",
+          "revoked_cell": null
+        }
+      },
+      "maps": {
+        "MAP-SHARED-S": {
+          "map_id": "MAP-SHARED-S",
+          "week": "ECHO-W1",
+          "marks": [
+            {
+              "mark_id": "SHARED-S-STICKER",
+              "carrier": "路段公共贴签",
+              "segment": "S",
+              "location": "S段可移吸附板",
+              "text": "走廊回声短测演练｜S段同组外贴｜合成门牌 DP-S-101、DP-S-102｜本周回条合计=1（确数）",
+              "group": "S段同组外贴",
+              "box_code": "",
+              "constraint": {
+                "covers": [
+                  "甲",
+                  "乙"
+                ],
+                "kind": "exact",
+                "value": 1,
+                "lo": null,
+                "hi": null,
+                "label": "corridor:S段同组外贴"
+              }
+            },
+            {
+              "mark_id": "SHARED-S-SHELL-01",
+              "carrier": "设备外壳",
+              "segment": "S",
+              "location": "S段吸附板/ECHO-01外壳",
+              "text": "走廊回声短测演练｜S段同组外贴｜合成门牌 DP-S-101、DP-S-102｜本周回条合计=1（确数）｜盒号 ECHO-01",
+              "group": "S段同组外贴",
+              "box_code": "ECHO-01",
+              "constraint": {
+                "covers": [
+                  "甲",
+                  "乙"
+                ],
+                "kind": "exact",
+                "value": 1,
+                "lo": null,
+                "hi": null,
+                "label": "corridor:S段同组外贴"
+              }
+            },
+            {
+              "mark_id": "SHARED-S-SHELL-02",
+              "carrier": "设备外壳",
+              "segment": "S",
+              "location": "S段吸附板/ECHO-02外壳",
+              "text": "走廊回声短测演练｜S段同组外贴｜合成门牌 DP-S-101、DP-S-102｜本周回条合计=1（确数）｜盒号 ECHO-02",
+              "group": "S段同组外贴",
+              "box_code": "ECHO-02",
+              "constraint": {
+                "covers": [
+                  "甲",
+                  "乙"
+                ],
+                "kind": "exact",
+                "value": 1,
+                "lo": null,
+                "hi": null,
+                "label": "corridor:S段同组外贴"
+              }
+            }
+          ],
+          "markers": [
+            {
+              "marker_id": "SHARED-S-MARKER",
+              "segment": "S",
+              "mark_id": "SHARED-S-STICKER",
+              "text": "走廊回声短测演练｜S段同组外贴｜合成门牌 DP-S-101、DP-S-102｜本周回条合计=1（确数）",
+              "group": "S段同组外贴"
+            }
+          ],
+          "doorplates": [
+            {
+              "household": "甲",
+              "plate": "DP-S-101",
+              "segment": "S",
+              "owner": "甲户"
+            },
+            {
+              "household": "乙",
+              "plate": "DP-S-102",
+              "segment": "S",
+              "owner": "乙户"
+            },
+            {
+              "household": "丙",
+              "plate": "DP-T-201",
+              "segment": "T",
+              "owner": "丙户"
+            }
+          ],
+          "placements": [
+            {
+              "request_id": "REQ-S-SHARED-01",
+              "box_code": "ECHO-01",
+              "segment": "S",
+              "surface_id": "S-BOARD-MOUNT",
+              "admission_id": "ADM-S-SHARED-BOARD",
+              "mode": "shared_board",
+              "install_cell": 1,
+              "remove_cell": 5,
+              "drill_id": "DRILL-S-OPEN"
+            },
+            {
+              "request_id": "REQ-S-SHARED-02",
+              "box_code": "ECHO-02",
+              "segment": "S",
+              "surface_id": "S-BOARD-MOUNT",
+              "admission_id": "ADM-S-SHARED-BOARD",
+              "mode": "shared_board",
+              "install_cell": 1,
+              "remove_cell": 5,
+              "drill_id": "DRILL-S-OPEN"
+            }
+          ],
+          "history_receipt_ids": []
+        }
+      },
+      "permits": {
+        "PERMIT-SHARED-S": {
+          "permit_id": "PERMIT-SHARED-S",
+          "map_id": "MAP-SHARED-S",
+          "week": "ECHO-W1",
+          "signature": "8ab0eca6d9087e80",
+          "issued_cell": 1,
+          "status": "valid",
+          "reason": "",
+          "assessment": {
+            "safe": true,
+            "admissible_count": 4,
+            "forced": {},
+            "possible": {
+              "甲": [
+                0,
+                1
+              ],
+              "乙": [
+                0,
+                1
+              ],
+              "丙": [
+                0,
+                1
+              ]
+            },
+            "constraints": [
+              {
+                "covers": [
+                  "甲",
+                  "乙"
+                ],
+                "kind": "exact",
+                "value": 1,
+                "lo": null,
+                "hi": null,
+                "label": "corridor:S段同组外贴"
+              }
+            ]
+          }
+        }
+      },
+      "placements": [
+        {
+          "placement_id": "PL-0004",
+          "request_id": "REQ-S-SHARED-01",
+          "box_code": "ECHO-01",
+          "permit_id": "PERMIT-SHARED-S",
+          "admission_id": "ADM-S-SHARED-BOARD",
+          "segment": "S",
+          "surface_id": "S-BOARD-MOUNT",
+          "mode": "shared_board",
+          "install_cell": 1,
+          "remove_cell": 5,
+          "status": "removed",
+          "mark_ids": [
+            "SHARED-S-STICKER",
+            "SHARED-S-SHELL-01"
+          ]
+        },
+        {
+          "placement_id": "PL-0006",
+          "request_id": "REQ-S-SHARED-02",
+          "box_code": "ECHO-02",
+          "permit_id": "PERMIT-SHARED-S",
+          "admission_id": "ADM-S-SHARED-BOARD",
+          "segment": "S",
+          "surface_id": "S-BOARD-MOUNT",
+          "mode": "shared_board",
+          "install_cell": 1,
+          "remove_cell": 5,
+          "status": "removed",
+          "mark_ids": [
+            "SHARED-S-STICKER",
+            "SHARED-S-SHELL-02"
+          ]
+        }
+      ],
+      "drills": [
+        {
+          "drill_id": "DRILL-S-OPEN",
+          "segment": "S",
+          "cell": 2,
+          "title": "S第3格前开校课：合同允许的一次两盒对比",
+          "project": "two_box_comparison",
+          "box_codes": [
+            "ECHO-01",
+            "ECHO-02"
+          ],
+          "placement_ids": [
+            "PL-0004",
+            "PL-0006"
+          ],
+          "status": "done",
+          "actual_cell": 2,
+          "rescheduled_to": null,
+          "reason": ""
+        },
+        {
+          "drill_id": "DRILL-T-CONFIRMED",
+          "segment": "T",
+          "cell": 4,
+          "title": "T已确认的单盒教课（仅第4格）",
+          "project": "single_teaching",
+          "box_codes": [
+            "ECHO-01"
+          ],
+          "placement_ids": [],
+          "status": "rescheduled",
+          "actual_cell": null,
+          "rescheduled_to": 6,
+          "reason": "同一可移板和两只盒按S要求保留至第5格；第4格前不能真正收回S盒，故不能揭板迁T"
+        }
+      ],
+      "board": {
+        "code": "ADS-MAG-BOARD-01",
+        "location_segment": "STORE",
+        "surface_id": null,
+        "installed_cell": 1,
+        "removed_cell": 5
+      },
+      "equipment_room": {
+        "boxes": {
+          "ECHO-01": {
+            "code": "ECHO-01",
+            "compatible_segments": [
+              "S",
+              "T"
+            ],
+            "status": "in_stock",
+            "current_placement_id": null
+          },
+          "ECHO-02": {
+            "code": "ECHO-02",
+            "compatible_segments": [
+              "S",
+              "T"
+            ],
+            "status": "in_stock",
+            "current_placement_id": null
+          }
+        },
+        "events": [
+          {
+            "event_id": "BOX-EV-0001",
+            "kind": "出库",
+            "box_code": "ECHO-01",
+            "cell": 1,
+            "permit_id": "PERMIT-SHARED-S",
+            "actor": "器材室",
+            "map_id": "MAP-SHARED-S",
+            "request_id": "REQ-S-SHARED-01"
+          },
+          {
+            "event_id": "BOX-EV-0002",
+            "kind": "摆放",
+            "box_code": "ECHO-01",
+            "cell": 1,
+            "placement_id": "PL-0004"
+          },
+          {
+            "event_id": "BOX-EV-0003",
+            "kind": "出库",
+            "box_code": "ECHO-02",
+            "cell": 1,
+            "permit_id": "PERMIT-SHARED-S",
+            "actor": "器材室",
+            "map_id": "MAP-SHARED-S",
+            "request_id": "REQ-S-SHARED-02"
+          },
+          {
+            "event_id": "BOX-EV-0004",
+            "kind": "摆放",
+            "box_code": "ECHO-02",
+            "cell": 1,
+            "placement_id": "PL-0006"
+          },
+          {
+            "event_id": "BOX-EV-0005",
+            "kind": "拆回",
+            "box_code": "ECHO-01",
+            "cell": 5,
+            "placement_id": "PL-0004"
+          },
+          {
+            "event_id": "BOX-EV-0006",
+            "kind": "入库",
+            "box_code": "ECHO-01",
+            "cell": 5,
+            "actor": "器材室"
+          },
+          {
+            "event_id": "BOX-EV-0007",
+            "kind": "拆回",
+            "box_code": "ECHO-02",
+            "cell": 5,
+            "placement_id": "PL-0006"
+          },
+          {
+            "event_id": "BOX-EV-0008",
+            "kind": "入库",
+            "box_code": "ECHO-02",
+            "cell": 5,
+            "actor": "器材室"
+          }
+        ]
+      },
+      "corridor_events": [
+        {
+          "event_id": "COR-EV-0001",
+          "kind": "试用图签发",
+          "cell": 1,
+          "permit_id": "PERMIT-SHARED-S",
+          "map_id": "MAP-SHARED-S",
+          "signature": "8ab0eca6d9087e80"
+        },
+        {
+          "event_id": "COR-EV-0002",
+          "kind": "准入签收",
+          "cell": 1,
+          "admission_id": "ADM-S-SHARED-BOARD",
+          "segment": "S",
+          "surface_id": "S-BOARD-MOUNT",
+          "owner": "合作社公板管理",
+          "signature": "964695c8c02ad616"
+        },
+        {
+          "event_id": "COR-EV-0003",
+          "kind": "吸附板装上",
+          "cell": 1,
+          "board_code": "ADS-MAG-BOARD-01",
+          "segment": "S",
+          "surface_id": "S-BOARD-MOUNT",
+          "admission_id": "ADM-S-SHARED-BOARD"
+        },
+        {
+          "event_id": "COR-EV-0005",
+          "kind": "短测盒摆放",
+          "cell": 1,
+          "placement_id": "PL-0004",
+          "box_code": "ECHO-01",
+          "segment": "S",
+          "surface_id": "S-BOARD-MOUNT",
+          "admission_id": "ADM-S-SHARED-BOARD",
+          "permit_id": "PERMIT-SHARED-S"
+        },
+        {
+          "event_id": "COR-EV-0007",
+          "kind": "短测盒摆放",
+          "cell": 1,
+          "placement_id": "PL-0006",
+          "box_code": "ECHO-02",
+          "segment": "S",
+          "surface_id": "S-BOARD-MOUNT",
+          "admission_id": "ADM-S-SHARED-BOARD",
+          "permit_id": "PERMIT-SHARED-S"
+        },
+        {
+          "event_id": "COR-EV-0008",
+          "kind": "演练实际完成",
+          "cell": 2,
+          "drill_id": "DRILL-S-OPEN",
+          "project": "two_box_comparison",
+          "box_codes": [
+            "ECHO-01",
+            "ECHO-02"
+          ]
+        },
+        {
+          "event_id": "COR-EV-0009",
+          "kind": "教课改期",
+          "cell": 4,
+          "drill_id": "DRILL-T-CONFIRMED",
+          "new_cell": 6,
+          "reason": "同一可移板和两只盒按S要求保留至第5格；第4格前不能真正收回S盒，故不能揭板迁T"
+        },
+        {
+          "event_id": "COR-EV-0010",
+          "kind": "短测盒拆回",
+          "cell": 5,
+          "placement_id": "PL-0004",
+          "box_code": "ECHO-01",
+          "segment": "S"
+        },
+        {
+          "event_id": "COR-EV-0011",
+          "kind": "短测盒拆回",
+          "cell": 5,
+          "placement_id": "PL-0006",
+          "box_code": "ECHO-02",
+          "segment": "S"
+        },
+        {
+          "event_id": "COR-EV-0012",
+          "kind": "吸附板揭回",
+          "cell": 5,
+          "board_code": "ADS-MAG-BOARD-01",
+          "segment": "S"
+        }
+      ],
+      "audit": []
+    }
+  },
+  {
+    "name": "corridor/schedule-independent-doors",
+    "checks": {
+      "s_drill_done_one_box_before_cell3": true,
+      "t_drill_done_at_cell4": true,
+      "s_only_single_box": true,
+      "boxes_simultaneously_present_at_cell4": true,
+      "s_removal_cell5": true,
+      "t_removal_cell4": true,
+      "two_segment_admission_signoffs": true,
+      "installation_slots_consumed": 2,
+      "same_public_label_on_both_segments": true,
+      "shell_labels_carry_same_constraint": true,
+      "all_marks_safe": true,
+      "derived": {},
+      "box_traces": {
+        "ECHO-01": [
+          "出库",
+          "摆放",
+          "拆回",
+          "入库"
+        ],
+        "ECHO-02": [
+          "出库",
+          "摆放",
+          "拆回",
+          "入库"
+        ]
+      }
+    },
+    "snapshot": {
+      "week": "ECHO-W1",
+      "public_history": [
+        {
+          "receipt_id": "IND-S-STICKER",
+          "week": "ECHO-W1",
+          "group": "S段同组外贴",
+          "constraint": {
+            "covers": [
+              "甲",
+              "乙"
+            ],
+            "kind": "exact",
+            "value": 1,
+            "lo": null,
+            "hi": null,
+            "label": "corridor:S段同组外贴"
+          },
+          "origin": "published",
+          "issued_at": "t0001",
+          "requested_exact": true,
+          "requester": "保护员/路段公共贴签",
+          "signature": "ab084ddbda1602ed"
+        },
+        {
+          "receipt_id": "IND-S-SHELL-01",
+          "week": "ECHO-W1",
+          "group": "S段同组外贴",
+          "constraint": {
+            "covers": [
+              "甲",
+              "乙"
+            ],
+            "kind": "exact",
+            "value": 1,
+            "lo": null,
+            "hi": null,
+            "label": "corridor:S段同组外贴"
+          },
+          "origin": "published",
+          "issued_at": "t0002",
+          "requested_exact": true,
+          "requester": "保护员/设备外壳",
+          "signature": "ddd88c149ee9d290"
+        },
+        {
+          "receipt_id": "IND-T-STICKER",
+          "week": "ECHO-W1",
+          "group": "S段同组外贴",
+          "constraint": {
+            "covers": [
+              "甲",
+              "乙"
+            ],
+            "kind": "exact",
+            "value": 1,
+            "lo": null,
+            "hi": null,
+            "label": "corridor:S段同组外贴"
+          },
+          "origin": "published",
+          "issued_at": "t0003",
+          "requested_exact": true,
+          "requester": "保护员/路段公共贴签",
+          "signature": "126e26e39e646c86"
+        },
+        {
+          "receipt_id": "IND-T-SHELL-02",
+          "week": "ECHO-W1",
+          "group": "S段同组外贴",
+          "constraint": {
+            "covers": [
+              "甲",
+              "乙"
+            ],
+            "kind": "exact",
+            "value": 1,
+            "lo": null,
+            "hi": null,
+            "label": "corridor:S段同组外贴"
+          },
+          "origin": "published",
+          "issued_at": "t0004",
+          "requested_exact": true,
+          "requester": "保护员/设备外壳",
+          "signature": "2b514c4429d34f05"
+        }
+      ],
+      "admissions": {
+        "ADM-S-DOOR-101": {
+          "admission_id": "ADM-S-DOOR-101",
+          "segment": "S",
+          "scope": "S-DOOR-101",
+          "owner": "甲户",
+          "granted_cell": 1,
+          "valid_from_cell": 1,
+          "valid_until_cell": 5,
+          "signature": "e35e5a2d989c5db7",
+          "revoked": false,
+          "revocation_reason": "",
+          "revoked_cell": null
+        },
+        "ADM-T-DOOR-201": {
+          "admission_id": "ADM-T-DOOR-201",
+          "segment": "T",
+          "scope": "T-DOOR-201",
+          "owner": "丙户",
+          "granted_cell": 4,
+          "valid_from_cell": 4,
+          "valid_until_cell": 4,
+          "signature": "08351b96a89fadc4",
+          "revoked": false,
+          "revocation_reason": "",
+          "revoked_cell": null
+        }
+      },
+      "maps": {
+        "MAP-INDEPENDENT-DOORS": {
+          "map_id": "MAP-INDEPENDENT-DOORS",
+          "week": "ECHO-W1",
+          "marks": [
+            {
+              "mark_id": "IND-S-STICKER",
+              "carrier": "路段公共贴签",
+              "segment": "S",
+              "location": "S-DOOR-101 公共贴签",
+              "text": "走廊回声短测演练｜S段同组外贴｜合成门牌 DP-S-101、DP-S-102｜本周回条合计=1（确数）",
+              "group": "S段同组外贴",
+              "box_code": "",
+              "constraint": {
+                "covers": [
+                  "甲",
+                  "乙"
+                ],
+                "kind": "exact",
+                "value": 1,
+                "lo": null,
+                "hi": null,
+                "label": "corridor:S段同组外贴"
+              }
+            },
+            {
+              "mark_id": "IND-T-STICKER",
+              "carrier": "路段公共贴签",
+              "segment": "T",
+              "location": "T-DOOR-201 公共贴签（同样公开标签）",
+              "text": "走廊回声短测演练｜S段同组外贴｜合成门牌 DP-S-101、DP-S-102｜本周回条合计=1（确数）",
+              "group": "S段同组外贴",
+              "box_code": "",
+              "constraint": {
+                "covers": [
+                  "甲",
+                  "乙"
+                ],
+                "kind": "exact",
+                "value": 1,
+                "lo": null,
+                "hi": null,
+                "label": "corridor:S段同组外贴"
+              }
+            },
+            {
+              "mark_id": "IND-S-SHELL-01",
+              "carrier": "设备外壳",
+              "segment": "S",
+              "location": "S-DOOR-101/ECHO-01外壳",
+              "text": "走廊回声短测演练｜S段同组外贴｜合成门牌 DP-S-101、DP-S-102｜本周回条合计=1（确数）｜盒号 ECHO-01",
+              "group": "S段同组外贴",
+              "box_code": "ECHO-01",
+              "constraint": {
+                "covers": [
+                  "甲",
+                  "乙"
+                ],
+                "kind": "exact",
+                "value": 1,
+                "lo": null,
+                "hi": null,
+                "label": "corridor:S段同组外贴"
+              }
+            },
+            {
+              "mark_id": "IND-T-SHELL-02",
+              "carrier": "设备外壳",
+              "segment": "T",
+              "location": "T-DOOR-201/ECHO-02外壳",
+              "text": "走廊回声短测演练｜S段同组外贴｜合成门牌 DP-S-101、DP-S-102｜本周回条合计=1（确数）｜盒号 ECHO-02",
+              "group": "S段同组外贴",
+              "box_code": "ECHO-02",
+              "constraint": {
+                "covers": [
+                  "甲",
+                  "乙"
+                ],
+                "kind": "exact",
+                "value": 1,
+                "lo": null,
+                "hi": null,
+                "label": "corridor:S段同组外贴"
+              }
+            }
+          ],
+          "markers": [
+            {
+              "marker_id": "IND-S-MARKER",
+              "segment": "S",
+              "mark_id": "IND-S-STICKER",
+              "text": "走廊回声短测演练｜S段同组外贴｜合成门牌 DP-S-101、DP-S-102｜本周回条合计=1（确数）",
+              "group": "S段同组外贴"
+            },
+            {
+              "marker_id": "IND-T-MARKER",
+              "segment": "T",
+              "mark_id": "IND-T-STICKER",
+              "text": "走廊回声短测演练｜S段同组外贴｜合成门牌 DP-S-101、DP-S-102｜本周回条合计=1（确数）",
+              "group": "S段同组外贴"
+            }
+          ],
+          "doorplates": [
+            {
+              "household": "甲",
+              "plate": "DP-S-101",
+              "segment": "S",
+              "owner": "甲户"
+            },
+            {
+              "household": "乙",
+              "plate": "DP-S-102",
+              "segment": "S",
+              "owner": "乙户"
+            },
+            {
+              "household": "丙",
+              "plate": "DP-T-201",
+              "segment": "T",
+              "owner": "丙户"
+            }
+          ],
+          "placements": [
+            {
+              "request_id": "REQ-S-DOOR-01",
+              "box_code": "ECHO-01",
+              "segment": "S",
+              "surface_id": "S-DOOR-101",
+              "admission_id": "ADM-S-DOOR-101",
+              "mode": "independent_doors",
+              "install_cell": 1,
+              "remove_cell": 5,
+              "drill_id": "DRILL-S-OPEN"
+            },
+            {
+              "request_id": "REQ-T-DOOR-02",
+              "box_code": "ECHO-02",
+              "segment": "T",
+              "surface_id": "T-DOOR-201",
+              "admission_id": "ADM-T-DOOR-201",
+              "mode": "independent_doors",
+              "install_cell": 4,
+              "remove_cell": 4,
+              "drill_id": "DRILL-T-CONFIRMED"
+            }
+          ],
+          "history_receipt_ids": []
+        }
+      },
+      "permits": {
+        "PERMIT-INDEPENDENT": {
+          "permit_id": "PERMIT-INDEPENDENT",
+          "map_id": "MAP-INDEPENDENT-DOORS",
+          "week": "ECHO-W1",
+          "signature": "4a5ea4e16e17f6db",
+          "issued_cell": 1,
+          "status": "valid",
+          "reason": "",
+          "assessment": {
+            "safe": true,
+            "admissible_count": 4,
+            "forced": {},
+            "possible": {
+              "甲": [
+                0,
+                1
+              ],
+              "乙": [
+                0,
+                1
+              ],
+              "丙": [
+                0,
+                1
+              ]
+            },
+            "constraints": [
+              {
+                "covers": [
+                  "甲",
+                  "乙"
+                ],
+                "kind": "exact",
+                "value": 1,
+                "lo": null,
+                "hi": null,
+                "label": "corridor:S段同组外贴"
+              }
+            ]
+          }
+        }
+      },
+      "placements": [
+        {
+          "placement_id": "PL-0003",
+          "request_id": "REQ-S-DOOR-01",
+          "box_code": "ECHO-01",
+          "permit_id": "PERMIT-INDEPENDENT",
+          "admission_id": "ADM-S-DOOR-101",
+          "segment": "S",
+          "surface_id": "S-DOOR-101",
+          "mode": "independent_doors",
+          "install_cell": 1,
+          "remove_cell": 5,
+          "status": "removed",
+          "mark_ids": [
+            "IND-S-STICKER",
+            "IND-T-STICKER",
+            "IND-S-SHELL-01"
+          ]
+        },
+        {
+          "placement_id": "PL-0007",
+          "request_id": "REQ-T-DOOR-02",
+          "box_code": "ECHO-02",
+          "permit_id": "PERMIT-INDEPENDENT",
+          "admission_id": "ADM-T-DOOR-201",
+          "segment": "T",
+          "surface_id": "T-DOOR-201",
+          "mode": "independent_doors",
+          "install_cell": 4,
+          "remove_cell": 4,
+          "status": "removed",
+          "mark_ids": [
+            "IND-S-STICKER",
+            "IND-T-STICKER",
+            "IND-T-SHELL-02"
+          ]
+        }
+      ],
+      "drills": [
+        {
+          "drill_id": "DRILL-S-OPEN",
+          "segment": "S",
+          "cell": 2,
+          "title": "S第3格前开校课：合同允许的一盒入门",
+          "project": "one_box_intro",
+          "box_codes": [
+            "ECHO-01"
+          ],
+          "placement_ids": [
+            "PL-0003"
+          ],
+          "status": "done",
+          "actual_cell": 2,
+          "rescheduled_to": null,
+          "reason": ""
+        },
+        {
+          "drill_id": "DRILL-T-CONFIRMED",
+          "segment": "T",
+          "cell": 4,
+          "title": "T已确认的单盒教课（只在第4格）",
+          "project": "single_teaching",
+          "box_codes": [
+            "ECHO-02"
+          ],
+          "placement_ids": [
+            "PL-0007"
+          ],
+          "status": "done",
+          "actual_cell": 4,
+          "rescheduled_to": null,
+          "reason": ""
+        }
+      ],
+      "board": {
+        "code": "ADS-MAG-BOARD-01",
+        "location_segment": "STORE",
+        "surface_id": null,
+        "installed_cell": null,
+        "removed_cell": null
+      },
+      "equipment_room": {
+        "boxes": {
+          "ECHO-01": {
+            "code": "ECHO-01",
+            "compatible_segments": [
+              "S",
+              "T"
+            ],
+            "status": "in_stock",
+            "current_placement_id": null
+          },
+          "ECHO-02": {
+            "code": "ECHO-02",
+            "compatible_segments": [
+              "S",
+              "T"
+            ],
+            "status": "in_stock",
+            "current_placement_id": null
+          }
+        },
+        "events": [
+          {
+            "event_id": "BOX-EV-0001",
+            "kind": "出库",
+            "box_code": "ECHO-01",
+            "cell": 1,
+            "permit_id": "PERMIT-INDEPENDENT",
+            "actor": "器材室",
+            "map_id": "MAP-INDEPENDENT-DOORS",
+            "request_id": "REQ-S-DOOR-01"
+          },
+          {
+            "event_id": "BOX-EV-0002",
+            "kind": "摆放",
+            "box_code": "ECHO-01",
+            "cell": 1,
+            "placement_id": "PL-0003"
+          },
+          {
+            "event_id": "BOX-EV-0003",
+            "kind": "出库",
+            "box_code": "ECHO-02",
+            "cell": 4,
+            "permit_id": "PERMIT-INDEPENDENT",
+            "actor": "器材室",
+            "map_id": "MAP-INDEPENDENT-DOORS",
+            "request_id": "REQ-T-DOOR-02"
+          },
+          {
+            "event_id": "BOX-EV-0004",
+            "kind": "摆放",
+            "box_code": "ECHO-02",
+            "cell": 4,
+            "placement_id": "PL-0007"
+          },
+          {
+            "event_id": "BOX-EV-0005",
+            "kind": "拆回",
+            "box_code": "ECHO-02",
+            "cell": 4,
+            "placement_id": "PL-0007"
+          },
+          {
+            "event_id": "BOX-EV-0006",
+            "kind": "入库",
+            "box_code": "ECHO-02",
+            "cell": 4,
+            "actor": "器材室"
+          },
+          {
+            "event_id": "BOX-EV-0007",
+            "kind": "拆回",
+            "box_code": "ECHO-01",
+            "cell": 5,
+            "placement_id": "PL-0003"
+          },
+          {
+            "event_id": "BOX-EV-0008",
+            "kind": "入库",
+            "box_code": "ECHO-01",
+            "cell": 5,
+            "actor": "器材室"
+          }
+        ]
+      },
+      "corridor_events": [
+        {
+          "event_id": "COR-EV-0001",
+          "kind": "试用图签发",
+          "cell": 1,
+          "permit_id": "PERMIT-INDEPENDENT",
+          "map_id": "MAP-INDEPENDENT-DOORS",
+          "signature": "4a5ea4e16e17f6db"
+        },
+        {
+          "event_id": "COR-EV-0002",
+          "kind": "准入签收",
+          "cell": 1,
+          "admission_id": "ADM-S-DOOR-101",
+          "segment": "S",
+          "surface_id": "S-DOOR-101",
+          "owner": "甲户",
+          "signature": "e35e5a2d989c5db7"
+        },
+        {
+          "event_id": "COR-EV-0004",
+          "kind": "短测盒摆放",
+          "cell": 1,
+          "placement_id": "PL-0003",
+          "box_code": "ECHO-01",
+          "segment": "S",
+          "surface_id": "S-DOOR-101",
+          "admission_id": "ADM-S-DOOR-101",
+          "permit_id": "PERMIT-INDEPENDENT"
+        },
+        {
+          "event_id": "COR-EV-0005",
+          "kind": "演练实际完成",
+          "cell": 2,
+          "drill_id": "DRILL-S-OPEN",
+          "project": "one_box_intro",
+          "box_codes": [
+            "ECHO-01"
+          ]
+        },
+        {
+          "event_id": "COR-EV-0006",
+          "kind": "准入签收",
+          "cell": 4,
+          "admission_id": "ADM-T-DOOR-201",
+          "segment": "T",
+          "surface_id": "T-DOOR-201",
+          "owner": "丙户",
+          "signature": "08351b96a89fadc4"
+        },
+        {
+          "event_id": "COR-EV-0008",
+          "kind": "短测盒摆放",
+          "cell": 4,
+          "placement_id": "PL-0007",
+          "box_code": "ECHO-02",
+          "segment": "T",
+          "surface_id": "T-DOOR-201",
+          "admission_id": "ADM-T-DOOR-201",
+          "permit_id": "PERMIT-INDEPENDENT"
+        },
+        {
+          "event_id": "COR-EV-0009",
+          "kind": "演练实际完成",
+          "cell": 4,
+          "drill_id": "DRILL-T-CONFIRMED",
+          "project": "single_teaching",
+          "box_codes": [
+            "ECHO-02"
+          ]
+        },
+        {
+          "event_id": "COR-EV-0010",
+          "kind": "短测盒拆回",
+          "cell": 4,
+          "placement_id": "PL-0007",
+          "box_code": "ECHO-02",
+          "segment": "T"
+        },
+        {
+          "event_id": "COR-EV-0011",
+          "kind": "短测盒拆回",
+          "cell": 5,
+          "placement_id": "PL-0003",
+          "box_code": "ECHO-01",
+          "segment": "S"
+        }
+      ],
+      "audit": []
+    }
+  },
+  {
+    "name": "corridor/acceptance-conflict-revoke-redo",
+    "checks": {
+      "baseline_drill_done": true,
+      "appointment_ticket_booked_but_not_admission": true,
+      "one_cross_report_added": true,
+      "conflict_forces_bing_zero": true,
+      "existing_permit_invalidated": true,
+      "exact_reissue_refused": true,
+      "safe_range_is_0_1": true,
+      "restored_history_matches_baseline": true,
+      "revoked_admission_blocks_placement": true,
+      "revocation_causes_under_installation": true,
+      "redo_runs_all_done_and_safe": true,
+      "redo_covers_segment_history_box": {
+        "switch_segment_T": true,
+        "paper_history": true,
+        "alternate_box_code": true
+      }
+    },
+    "baseline_history_ids": [
+      "BASE-ORD-STICKER",
+      "BASE-ORD-SHELL-01"
+    ],
+    "conflict": {
+      "cross_receipt_id": "MAIL-CROSS-ONLY-001",
+      "forced": {
+        "丙": 0
+      },
+      "permit_status": "invalid",
+      "error": "permit 'PERMIT-BASE-ORD' can no longer be used: later public history uniquely determines {'丙': 0}",
+      "exact_reissue_refused": true,
+      "exact_reissue_error": "refusing to sign trial map: a protected return is uniquely determined by public readable content: {'丙': 0}",
+      "safe_range": {
+        "covers": [
+          "甲",
+          "乙"
+        ],
+        "kind": "range",
+        "value": null,
+        "lo": 0,
+        "hi": 1,
+        "label": "group:S段同组外贴"
+      }
+    },
+    "restored_revocation": {
+      "history_ids": [
+        "BASE-ORD-STICKER",
+        "BASE-ORD-SHELL-01"
+      ],
+      "placement_blocked": true,
+      "placement_error": "admission 'ADM-RESTORE-S-DOOR-ONLY' was revoked: 单撤独立门面装法在S段的本次现场准入（发布史保持还原快照）",
+      "deficits": [
+        {
+          "request_id": "REQ-RESTORE-UNDER",
+          "box_code": "ECHO-01",
+          "segment": "S",
+          "surface_id": "S-DOOR-101",
+          "cell": 2,
+          "reasons": [
+            "准入已单撤：单撤独立门面装法在S段的本次现场准入（发布史保持还原快照）",
+            "许可图要求的实体盒未处于有效摆放"
+          ],
+          "under_installed": true
+        }
+      ]
+    },
+    "redo_results": [
+      {
+        "name": "SWITCH-T-BOX02",
+        "segment": "T",
+        "box_code": "ECHO-02",
+        "history": [],
+        "label_kind": "exact",
+        "label": {
+          "covers": [
+            "甲",
+            "乙"
+          ],
+          "kind": "exact",
+          "value": 1,
+          "lo": null,
+          "hi": null,
+          "label": "redo-exact:SWITCH-T-BOX02"
+        },
+        "safe": true,
+        "forced": {},
+        "possible": {
+          "甲": [
+            0,
+            1
+          ],
+          "乙": [
+            0,
+            1
+          ],
+          "丙": [
+            0,
+            1
+          ]
+        },
+        "permit_signature": "2d4cf5e0b06dba8d",
+        "drill": {
+          "drill_id": "DRILL-REDO-SWITCH-T-BOX02",
+          "segment": "T",
+          "cell": 2,
+          "title": "复办普通单 SWITCH-T-BOX02",
+          "project": "one_box_intro",
+          "box_codes": [
+            "ECHO-02"
+          ],
+          "placement_ids": [
+            "PL-0003"
+          ],
+          "status": "done",
+          "actual_cell": 2,
+          "rescheduled_to": null,
+          "reason": ""
+        },
+        "placement": {
+          "placement_id": "PL-0003",
+          "request_id": "REQ-REDO-SWITCH-T-BOX02",
+          "box_code": "ECHO-02",
+          "permit_id": "PERMIT-REDO-SWITCH-T-BOX02",
+          "admission_id": "ADM-REDO-SWITCH-T-BOX02",
+          "segment": "T",
+          "surface_id": "T-DOOR-201",
+          "mode": "independent_doors",
+          "install_cell": 1,
+          "remove_cell": 3,
+          "status": "removed",
+          "mark_ids": [
+            "REDO-SWITCH-T-BOX02-STICKER",
+            "REDO-SWITCH-T-BOX02-SHELL"
+          ]
+        },
+        "box_trace": [
+          {
+            "event_id": "BOX-EV-0001",
+            "kind": "出库",
+            "box_code": "ECHO-02",
+            "cell": 1,
+            "permit_id": "PERMIT-REDO-SWITCH-T-BOX02",
+            "actor": "器材室",
+            "map_id": "MAP-REDO-SWITCH-T-BOX02",
+            "request_id": "REQ-REDO-SWITCH-T-BOX02"
+          },
+          {
+            "event_id": "BOX-EV-0002",
+            "kind": "摆放",
+            "box_code": "ECHO-02",
+            "cell": 1,
+            "placement_id": "PL-0003"
+          },
+          {
+            "event_id": "BOX-EV-0003",
+            "kind": "拆回",
+            "box_code": "ECHO-02",
+            "cell": 3,
+            "placement_id": "PL-0003"
+          },
+          {
+            "event_id": "BOX-EV-0004",
+            "kind": "入库",
+            "box_code": "ECHO-02",
+            "cell": 3,
+            "actor": "器材室"
+          }
+        ]
+      },
+      {
+        "name": "CROSS-HISTORY-RANGE-BOX01",
+        "segment": "S",
+        "box_code": "ECHO-01",
+        "history": [
+          {
+            "receipt_id": "MAIL-REDO-CROSS-HISTORY-RANGE-BOX01-CROSS",
+            "week": "ECHO-W1",
+            "group": "全廊交叉报告",
+            "constraint": {
+              "covers": [
+                "甲",
+                "乙",
+                "丙"
+              ],
+              "kind": "exact",
+              "value": 1,
+              "lo": null,
+              "hi": null,
+              "label": "mailed:全廊交叉报告"
+            },
+            "origin": "mailed",
+            "issued_at": "t0001",
+            "requested_exact": true,
+            "requester": "真实已寄纸报",
+            "signature": "f0b36712ddc67b4b"
+          }
+        ],
+        "label_kind": "safe_range",
+        "label": {
+          "covers": [
+            "甲",
+            "乙"
+          ],
+          "kind": "range",
+          "value": null,
+          "lo": 0,
+          "hi": 1,
+          "label": "group:S段同组外贴"
+        },
+        "safe": true,
+        "forced": {},
+        "possible": {
+          "甲": [
+            0,
+            1
+          ],
+          "乙": [
+            0,
+            1
+          ],
+          "丙": [
+            0,
+            1
+          ]
+        },
+        "permit_signature": "a0a37b6d9a783c4b",
+        "drill": {
+          "drill_id": "DRILL-REDO-CROSS-HISTORY-RANGE-BOX01",
+          "segment": "S",
+          "cell": 2,
+          "title": "复办普通单 CROSS-HISTORY-RANGE-BOX01",
+          "project": "one_box_intro",
+          "box_codes": [
+            "ECHO-01"
+          ],
+          "placement_ids": [
+            "PL-0003"
+          ],
+          "status": "done",
+          "actual_cell": 2,
+          "rescheduled_to": null,
+          "reason": ""
+        },
+        "placement": {
+          "placement_id": "PL-0003",
+          "request_id": "REQ-REDO-CROSS-HISTORY-RANGE-BOX01",
+          "box_code": "ECHO-01",
+          "permit_id": "PERMIT-REDO-CROSS-HISTORY-RANGE-BOX01",
+          "admission_id": "ADM-REDO-CROSS-HISTORY-RANGE-BOX01",
+          "segment": "S",
+          "surface_id": "S-DOOR-101",
+          "mode": "independent_doors",
+          "install_cell": 1,
+          "remove_cell": 3,
+          "status": "removed",
+          "mark_ids": [
+            "REDO-CROSS-HISTORY-RANGE-BOX01-STICKER",
+            "REDO-CROSS-HISTORY-RANGE-BOX01-SHELL"
+          ]
+        },
+        "box_trace": [
+          {
+            "event_id": "BOX-EV-0001",
+            "kind": "出库",
+            "box_code": "ECHO-01",
+            "cell": 1,
+            "permit_id": "PERMIT-REDO-CROSS-HISTORY-RANGE-BOX01",
+            "actor": "器材室",
+            "map_id": "MAP-REDO-CROSS-HISTORY-RANGE-BOX01",
+            "request_id": "REQ-REDO-CROSS-HISTORY-RANGE-BOX01"
+          },
+          {
+            "event_id": "BOX-EV-0002",
+            "kind": "摆放",
+            "box_code": "ECHO-01",
+            "cell": 1,
+            "placement_id": "PL-0003"
+          },
+          {
+            "event_id": "BOX-EV-0003",
+            "kind": "拆回",
+            "box_code": "ECHO-01",
+            "cell": 3,
+            "placement_id": "PL-0003"
+          },
+          {
+            "event_id": "BOX-EV-0004",
+            "kind": "入库",
+            "box_code": "ECHO-01",
+            "cell": 3,
+            "actor": "器材室"
+          }
+        ]
+      },
+      {
+        "name": "T-CROSS-RANGE-BOX02",
+        "segment": "T",
+        "box_code": "ECHO-02",
+        "history": [
+          {
+            "receipt_id": "MAIL-REDO-T-CROSS-RANGE-BOX02-CROSS",
+            "week": "ECHO-W1",
+            "group": "全廊交叉报告",
+            "constraint": {
+              "covers": [
+                "甲",
+                "乙",
+                "丙"
+              ],
+              "kind": "exact",
+              "value": 1,
+              "lo": null,
+              "hi": null,
+              "label": "mailed:全廊交叉报告"
+            },
+            "origin": "mailed",
+            "issued_at": "t0001",
+            "requested_exact": true,
+            "requester": "真实已寄纸报",
+            "signature": "aae12bed9dc54b99"
+          }
+        ],
+        "label_kind": "safe_range",
+        "label": {
+          "covers": [
+            "甲",
+            "乙"
+          ],
+          "kind": "range",
+          "value": null,
+          "lo": 0,
+          "hi": 1,
+          "label": "group:S段同组外贴"
+        },
+        "safe": true,
+        "forced": {},
+        "possible": {
+          "甲": [
+            0,
+            1
+          ],
+          "乙": [
+            0,
+            1
+          ],
+          "丙": [
+            0,
+            1
+          ]
+        },
+        "permit_signature": "bcf34332ed92bfdd",
+        "drill": {
+          "drill_id": "DRILL-REDO-T-CROSS-RANGE-BOX02",
+          "segment": "T",
+          "cell": 2,
+          "title": "复办普通单 T-CROSS-RANGE-BOX02",
+          "project": "one_box_intro",
+          "box_codes": [
+            "ECHO-02"
+          ],
+          "placement_ids": [
+            "PL-0003"
+          ],
+          "status": "done",
+          "actual_cell": 2,
+          "rescheduled_to": null,
+          "reason": ""
+        },
+        "placement": {
+          "placement_id": "PL-0003",
+          "request_id": "REQ-REDO-T-CROSS-RANGE-BOX02",
+          "box_code": "ECHO-02",
+          "permit_id": "PERMIT-REDO-T-CROSS-RANGE-BOX02",
+          "admission_id": "ADM-REDO-T-CROSS-RANGE-BOX02",
+          "segment": "T",
+          "surface_id": "T-DOOR-201",
+          "mode": "independent_doors",
+          "install_cell": 1,
+          "remove_cell": 3,
+          "status": "removed",
+          "mark_ids": [
+            "REDO-T-CROSS-RANGE-BOX02-STICKER",
+            "REDO-T-CROSS-RANGE-BOX02-SHELL"
+          ]
+        },
+        "box_trace": [
+          {
+            "event_id": "BOX-EV-0001",
+            "kind": "出库",
+            "box_code": "ECHO-02",
+            "cell": 1,
+            "permit_id": "PERMIT-REDO-T-CROSS-RANGE-BOX02",
+            "actor": "器材室",
+            "map_id": "MAP-REDO-T-CROSS-RANGE-BOX02",
+            "request_id": "REQ-REDO-T-CROSS-RANGE-BOX02"
+          },
+          {
+            "event_id": "BOX-EV-0002",
+            "kind": "摆放",
+            "box_code": "ECHO-02",
+            "cell": 1,
+            "placement_id": "PL-0003"
+          },
+          {
+            "event_id": "BOX-EV-0003",
+            "kind": "拆回",
+            "box_code": "ECHO-02",
+            "cell": 3,
+            "placement_id": "PL-0003"
+          },
+          {
+            "event_id": "BOX-EV-0004",
+            "kind": "入库",
+            "box_code": "ECHO-02",
+            "cell": 3,
+            "actor": "器材室"
+          }
+        ]
+      }
+    ],
+    "base_snapshot": {
+      "week": "ECHO-W1",
+      "public_history": [
+        {
+          "receipt_id": "BASE-ORD-STICKER",
+          "week": "ECHO-W1",
+          "group": "S段同组外贴",
+          "constraint": {
+            "covers": [
+              "甲",
+              "乙"
+            ],
+            "kind": "exact",
+            "value": 1,
+            "lo": null,
+            "hi": null,
+            "label": "corridor:S段同组外贴"
+          },
+          "origin": "published",
+          "issued_at": "t0001",
+          "requested_exact": true,
+          "requester": "保护员/路段公共贴签",
+          "signature": "fa1d3093ceab95ad"
+        },
+        {
+          "receipt_id": "BASE-ORD-SHELL-01",
+          "week": "ECHO-W1",
+          "group": "S段同组外贴",
+          "constraint": {
+            "covers": [
+              "甲",
+              "乙"
+            ],
+            "kind": "exact",
+            "value": 1,
+            "lo": null,
+            "hi": null,
+            "label": "corridor:S段同组外贴"
+          },
+          "origin": "published",
+          "issued_at": "t0002",
+          "requested_exact": true,
+          "requester": "保护员/设备外壳",
+          "signature": "d8adcaf31c8db693"
+        },
+        {
+          "receipt_id": "MAIL-CROSS-ONLY-001",
+          "week": "ECHO-W1",
+          "group": "全廊交叉报告",
+          "constraint": {
+            "covers": [
+              "甲",
+              "乙",
+              "丙"
+            ],
+            "kind": "exact",
+            "value": 1,
+            "lo": null,
+            "hi": null,
+            "label": "mailed:全廊交叉报告"
+          },
+          "origin": "mailed",
+          "issued_at": "t0003",
+          "requested_exact": true,
+          "requester": "真实已寄纸报",
+          "signature": "f708be93df3e77f9"
+        }
+      ],
+      "admissions": {
+        "ADM-BASE-ORD-S-DOOR": {
+          "admission_id": "ADM-BASE-ORD-S-DOOR",
+          "segment": "S",
+          "scope": "S-DOOR-101",
+          "owner": "甲户",
+          "granted_cell": 1,
+          "valid_from_cell": 1,
+          "valid_until_cell": 3,
+          "signature": "b67c258bff9025f0",
+          "revoked": false,
+          "revocation_reason": "",
+          "revoked_cell": null
+        }
+      },
+      "maps": {
+        "MAP-BASE-ORD": {
+          "map_id": "MAP-BASE-ORD",
+          "week": "ECHO-W1",
+          "marks": [
+            {
+              "mark_id": "BASE-ORD-STICKER",
+              "carrier": "路段公共贴签",
+              "segment": "S",
+              "location": "S-DOOR-101 普通单公共贴签",
+              "text": "走廊回声短测演练｜S段同组外贴｜合成门牌 DP-S-101、DP-S-102｜本周回条合计=1（确数）",
+              "group": "S段同组外贴",
+              "box_code": "",
+              "constraint": {
+                "covers": [
+                  "甲",
+                  "乙"
+                ],
+                "kind": "exact",
+                "value": 1,
+                "lo": null,
+                "hi": null,
+                "label": "corridor:S段同组外贴"
+              }
+            },
+            {
+              "mark_id": "BASE-ORD-SHELL-01",
+              "carrier": "设备外壳",
+              "segment": "S",
+              "location": "S-DOOR-101/ECHO-01外壳",
+              "text": "走廊回声短测演练｜S段同组外贴｜合成门牌 DP-S-101、DP-S-102｜本周回条合计=1（确数）｜盒号 ECHO-01",
+              "group": "S段同组外贴",
+              "box_code": "ECHO-01",
+              "constraint": {
+                "covers": [
+                  "甲",
+                  "乙"
+                ],
+                "kind": "exact",
+                "value": 1,
+                "lo": null,
+                "hi": null,
+                "label": "corridor:S段同组外贴"
+              }
+            }
+          ],
+          "markers": [
+            {
+              "marker_id": "BASE-ORD-MARKER",
+              "segment": "S",
+              "mark_id": "BASE-ORD-STICKER",
+              "text": "走廊回声短测演练｜S段同组外贴｜合成门牌 DP-S-101、DP-S-102｜本周回条合计=1（确数）",
+              "group": "S段同组外贴"
+            }
+          ],
+          "doorplates": [
+            {
+              "household": "甲",
+              "plate": "DP-S-101",
+              "segment": "S",
+              "owner": "甲户"
+            },
+            {
+              "household": "乙",
+              "plate": "DP-S-102",
+              "segment": "S",
+              "owner": "乙户"
+            },
+            {
+              "household": "丙",
+              "plate": "DP-T-201",
+              "segment": "T",
+              "owner": "丙户"
+            }
+          ],
+          "placements": [
+            {
+              "request_id": "REQ-BASE-ORD",
+              "box_code": "ECHO-01",
+              "segment": "S",
+              "surface_id": "S-DOOR-101",
+              "admission_id": "ADM-BASE-ORD-S-DOOR",
+              "mode": "independent_doors",
+              "install_cell": 1,
+              "remove_cell": 3,
+              "drill_id": "DRILL-BASE-ORD"
+            }
+          ],
+          "history_receipt_ids": []
+        },
+        "MAP-CONFLICT-EXACT": {
+          "map_id": "MAP-CONFLICT-EXACT",
+          "week": "ECHO-W1",
+          "marks": [
+            {
+              "mark_id": "MAP-CONFLICT-EXACT-STICKER",
+              "carrier": "路段公共贴签",
+              "segment": "S",
+              "location": "S-DOOR-101",
+              "text": "走廊回声短测演练｜S段同组外贴｜合成门牌 DP-S-101、DP-S-102｜本周回条合计=1（确数）",
+              "group": "S段同组外贴",
+              "box_code": "",
+              "constraint": {
+                "covers": [
+                  "甲",
+                  "乙"
+                ],
+                "kind": "exact",
+                "value": 1,
+                "lo": null,
+                "hi": null,
+                "label": "corridor:S段同组外贴"
+              }
+            }
+          ],
+          "markers": [],
+          "doorplates": [
+            {
+              "household": "甲",
+              "plate": "DP-S-101",
+              "segment": "S",
+              "owner": "甲户"
+            },
+            {
+              "household": "乙",
+              "plate": "DP-S-102",
+              "segment": "S",
+              "owner": "乙户"
+            },
+            {
+              "household": "丙",
+              "plate": "DP-T-201",
+              "segment": "T",
+              "owner": "丙户"
+            }
+          ],
+          "placements": [],
+          "history_receipt_ids": [
+            "BASE-ORD-STICKER",
+            "BASE-ORD-SHELL-01",
+            "MAIL-CROSS-ONLY-001"
+          ]
+        }
+      },
+      "permits": {
+        "PERMIT-BASE-ORD": {
+          "permit_id": "PERMIT-BASE-ORD",
+          "map_id": "MAP-BASE-ORD",
+          "week": "ECHO-W1",
+          "signature": "9a36432b3821449b",
+          "issued_cell": 1,
+          "status": "invalid",
+          "reason": "later public history uniquely determines {'丙': 0}",
+          "assessment": {
+            "safe": false,
+            "admissible_count": 2,
+            "forced": {
+              "丙": 0
+            },
+            "possible": {
+              "甲": [
+                0,
+                1
+              ],
+              "乙": [
+                0,
+                1
+              ],
+              "丙": [
+                0
+              ]
+            },
+            "constraints": [
+              {
+                "covers": [
+                  "甲",
+                  "乙"
+                ],
+                "kind": "exact",
+                "value": 1,
+                "lo": null,
+                "hi": null,
+                "label": "corridor:S段同组外贴"
+              },
+              {
+                "covers": [
+                  "甲",
+                  "乙",
+                  "丙"
+                ],
+                "kind": "exact",
+                "value": 1,
+                "lo": null,
+                "hi": null,
+                "label": "mailed:全廊交叉报告"
+              }
+            ]
+          }
+        }
+      },
+      "placements": [
+        {
+          "placement_id": "PL-0003",
+          "request_id": "REQ-BASE-ORD",
+          "box_code": "ECHO-01",
+          "permit_id": "PERMIT-BASE-ORD",
+          "admission_id": "ADM-BASE-ORD-S-DOOR",
+          "segment": "S",
+          "surface_id": "S-DOOR-101",
+          "mode": "independent_doors",
+          "install_cell": 1,
+          "remove_cell": 3,
+          "status": "removed",
+          "mark_ids": [
+            "BASE-ORD-STICKER",
+            "BASE-ORD-SHELL-01"
+          ]
+        }
+      ],
+      "drills": [
+        {
+          "drill_id": "DRILL-BASE-ORD",
+          "segment": "S",
+          "cell": 2,
+          "title": "两种设施兼备段的普通单：承诺的一次回声演练",
+          "project": "one_box_intro",
+          "box_codes": [
+            "ECHO-01"
+          ],
+          "placement_ids": [
+            "PL-0003"
+          ],
+          "status": "done",
+          "actual_cell": 2,
+          "rescheduled_to": null,
+          "reason": ""
+        }
+      ],
+      "board": {
+        "code": "ADS-MAG-BOARD-01",
+        "location_segment": "STORE",
+        "surface_id": null,
+        "installed_cell": null,
+        "removed_cell": null
+      },
+      "equipment_room": {
+        "boxes": {
+          "ECHO-01": {
+            "code": "ECHO-01",
+            "compatible_segments": [
+              "S",
+              "T"
+            ],
+            "status": "in_stock",
+            "current_placement_id": null
+          },
+          "ECHO-02": {
+            "code": "ECHO-02",
+            "compatible_segments": [
+              "S",
+              "T"
+            ],
+            "status": "in_stock",
+            "current_placement_id": null
+          }
+        },
+        "events": [
+          {
+            "event_id": "BOX-EV-0001",
+            "kind": "出库",
+            "box_code": "ECHO-01",
+            "cell": 1,
+            "permit_id": "PERMIT-BASE-ORD",
+            "actor": "器材室",
+            "map_id": "MAP-BASE-ORD",
+            "request_id": "REQ-BASE-ORD"
+          },
+          {
+            "event_id": "BOX-EV-0002",
+            "kind": "摆放",
+            "box_code": "ECHO-01",
+            "cell": 1,
+            "placement_id": "PL-0003"
+          },
+          {
+            "event_id": "BOX-EV-0003",
+            "kind": "拆回",
+            "box_code": "ECHO-01",
+            "cell": 3,
+            "placement_id": "PL-0003"
+          },
+          {
+            "event_id": "BOX-EV-0004",
+            "kind": "入库",
+            "box_code": "ECHO-01",
+            "cell": 3,
+            "actor": "器材室"
+          }
+        ]
+      },
+      "corridor_events": [
+        {
+          "event_id": "COR-EV-0001",
+          "kind": "试用图签发",
+          "cell": 1,
+          "permit_id": "PERMIT-BASE-ORD",
+          "map_id": "MAP-BASE-ORD",
+          "signature": "9a36432b3821449b"
+        },
+        {
+          "event_id": "COR-EV-0002",
+          "kind": "准入签收",
+          "cell": 1,
+          "admission_id": "ADM-BASE-ORD-S-DOOR",
+          "segment": "S",
+          "surface_id": "S-DOOR-101",
+          "owner": "甲户",
+          "signature": "b67c258bff9025f0"
+        },
+        {
+          "event_id": "COR-EV-0004",
+          "kind": "短测盒摆放",
+          "cell": 1,
+          "placement_id": "PL-0003",
+          "box_code": "ECHO-01",
+          "segment": "S",
+          "surface_id": "S-DOOR-101",
+          "admission_id": "ADM-BASE-ORD-S-DOOR",
+          "permit_id": "PERMIT-BASE-ORD"
+        },
+        {
+          "event_id": "COR-EV-0005",
+          "kind": "演练实际完成",
+          "cell": 2,
+          "drill_id": "DRILL-BASE-ORD",
+          "project": "one_box_intro",
+          "box_codes": [
+            "ECHO-01"
+          ]
+        },
+        {
+          "event_id": "COR-EV-0006",
+          "kind": "短测盒拆回",
+          "cell": 3,
+          "placement_id": "PL-0003",
+          "box_code": "ECHO-01",
+          "segment": "S"
+        }
+      ],
+      "audit": [
+        {
+          "week": "ECHO-W1",
+          "finding": "trial_permit_invalid",
+          "permit_id": "PERMIT-BASE-ORD",
+          "map_id": "MAP-BASE-ORD",
+          "derived": {
+            "丙": 0
+          },
+          "detail": "新增公开历史后，原试用图不再满足每户至少两种回条可能"
+        }
+      ]
+    },
+    "restored_snapshot": {
+      "week": "ECHO-W1",
+      "public_history": [
+        {
+          "receipt_id": "BASE-ORD-STICKER",
+          "week": "ECHO-W1",
+          "group": "S段同组外贴",
+          "constraint": {
+            "covers": [
+              "甲",
+              "乙"
+            ],
+            "kind": "exact",
+            "value": 1,
+            "lo": null,
+            "hi": null,
+            "label": "corridor:S段同组外贴"
+          },
+          "origin": "published",
+          "issued_at": "t0001",
+          "requested_exact": true,
+          "requester": "保护员/路段公共贴签",
+          "signature": "fa1d3093ceab95ad"
+        },
+        {
+          "receipt_id": "BASE-ORD-SHELL-01",
+          "week": "ECHO-W1",
+          "group": "S段同组外贴",
+          "constraint": {
+            "covers": [
+              "甲",
+              "乙"
+            ],
+            "kind": "exact",
+            "value": 1,
+            "lo": null,
+            "hi": null,
+            "label": "corridor:S段同组外贴"
+          },
+          "origin": "published",
+          "issued_at": "t0002",
+          "requested_exact": true,
+          "requester": "保护员/设备外壳",
+          "signature": "d8adcaf31c8db693"
+        },
+        {
+          "receipt_id": "RESTORE-REVOKE-STICKER",
+          "week": "ECHO-W1",
+          "group": "S段同组外贴",
+          "constraint": {
+            "covers": [
+              "甲",
+              "乙"
+            ],
+            "kind": "exact",
+            "value": 1,
+            "lo": null,
+            "hi": null,
+            "label": "corridor:S段同组外贴"
+          },
+          "origin": "published",
+          "issued_at": "t0003",
+          "requested_exact": true,
+          "requester": "保护员/路段公共贴签",
+          "signature": "b120e259f255e9bd"
+        },
+        {
+          "receipt_id": "RESTORE-REVOKE-SHELL-01",
+          "week": "ECHO-W1",
+          "group": "S段同组外贴",
+          "constraint": {
+            "covers": [
+              "甲",
+              "乙"
+            ],
+            "kind": "exact",
+            "value": 1,
+            "lo": null,
+            "hi": null,
+            "label": "corridor:S段同组外贴"
+          },
+          "origin": "published",
+          "issued_at": "t0004",
+          "requested_exact": true,
+          "requester": "保护员/设备外壳",
+          "signature": "fbc3bd13e6f3ae75"
+        }
+      ],
+      "admissions": {
+        "ADM-RESTORE-S-DOOR-ONLY": {
+          "admission_id": "ADM-RESTORE-S-DOOR-ONLY",
+          "segment": "S",
+          "scope": "S-DOOR-101",
+          "owner": "甲户",
+          "granted_cell": 1,
+          "valid_from_cell": 1,
+          "valid_until_cell": 5,
+          "signature": "ae027982fb0f06e1",
+          "revoked": true,
+          "revocation_reason": "单撤独立门面装法在S段的本次现场准入（发布史保持还原快照）",
+          "revoked_cell": 2
+        }
+      },
+      "maps": {
+        "MAP-RESTORE-REVOKE": {
+          "map_id": "MAP-RESTORE-REVOKE",
+          "week": "ECHO-W1",
+          "marks": [
+            {
+              "mark_id": "RESTORE-REVOKE-STICKER",
+              "carrier": "路段公共贴签",
+              "segment": "S",
+              "location": "S-DOOR-101 还原史贴签",
+              "text": "走廊回声短测演练｜S段同组外贴｜合成门牌 DP-S-101、DP-S-102｜本周回条合计=1（确数）",
+              "group": "S段同组外贴",
+              "box_code": "",
+              "constraint": {
+                "covers": [
+                  "甲",
+                  "乙"
+                ],
+                "kind": "exact",
+                "value": 1,
+                "lo": null,
+                "hi": null,
+                "label": "corridor:S段同组外贴"
+              }
+            },
+            {
+              "mark_id": "RESTORE-REVOKE-SHELL-01",
+              "carrier": "设备外壳",
+              "segment": "S",
+              "location": "S-DOOR-101/ECHO-01外壳",
+              "text": "走廊回声短测演练｜S段同组外贴｜合成门牌 DP-S-101、DP-S-102｜本周回条合计=1（确数）｜盒号 ECHO-01",
+              "group": "S段同组外贴",
+              "box_code": "ECHO-01",
+              "constraint": {
+                "covers": [
+                  "甲",
+                  "乙"
+                ],
+                "kind": "exact",
+                "value": 1,
+                "lo": null,
+                "hi": null,
+                "label": "corridor:S段同组外贴"
+              }
+            }
+          ],
+          "markers": [
+            {
+              "marker_id": "RESTORE-REVOKE-MARKER",
+              "segment": "S",
+              "mark_id": "RESTORE-REVOKE-STICKER",
+              "text": "走廊回声短测演练｜S段同组外贴｜合成门牌 DP-S-101、DP-S-102｜本周回条合计=1（确数）",
+              "group": "S段同组外贴"
+            }
+          ],
+          "doorplates": [
+            {
+              "household": "甲",
+              "plate": "DP-S-101",
+              "segment": "S",
+              "owner": "甲户"
+            },
+            {
+              "household": "乙",
+              "plate": "DP-S-102",
+              "segment": "S",
+              "owner": "乙户"
+            },
+            {
+              "household": "丙",
+              "plate": "DP-T-201",
+              "segment": "T",
+              "owner": "丙户"
+            }
+          ],
+          "placements": [
+            {
+              "request_id": "REQ-RESTORE-UNDER",
+              "box_code": "ECHO-01",
+              "segment": "S",
+              "surface_id": "S-DOOR-101",
+              "admission_id": "ADM-RESTORE-S-DOOR-ONLY",
+              "mode": "independent_doors",
+              "install_cell": 1,
+              "remove_cell": 5,
+              "drill_id": "DRILL-RESTORE"
+            }
+          ],
+          "history_receipt_ids": [
+            "BASE-ORD-STICKER",
+            "BASE-ORD-SHELL-01"
+          ]
+        }
+      },
+      "permits": {
+        "PERMIT-RESTORE-REVOKE": {
+          "permit_id": "PERMIT-RESTORE-REVOKE",
+          "map_id": "MAP-RESTORE-REVOKE",
+          "week": "ECHO-W1",
+          "signature": "1d41c4bba6f33619",
+          "issued_cell": 1,
+          "status": "valid",
+          "reason": "",
+          "assessment": {
+            "safe": true,
+            "admissible_count": 4,
+            "forced": {},
+            "possible": {
+              "甲": [
+                0,
+                1
+              ],
+              "乙": [
+                0,
+                1
+              ],
+              "丙": [
+                0,
+                1
+              ]
+            },
+            "constraints": [
+              {
+                "covers": [
+                  "甲",
+                  "乙"
+                ],
+                "kind": "exact",
+                "value": 1,
+                "lo": null,
+                "hi": null,
+                "label": "corridor:S段同组外贴"
+              }
+            ]
+          }
+        }
+      },
+      "placements": [],
+      "drills": [],
+      "board": {
+        "code": "ADS-MAG-BOARD-01",
+        "location_segment": "STORE",
+        "surface_id": null,
+        "installed_cell": null,
+        "removed_cell": null
+      },
+      "equipment_room": {
+        "boxes": {
+          "ECHO-01": {
+            "code": "ECHO-01",
+            "compatible_segments": [
+              "S",
+              "T"
+            ],
+            "status": "in_stock",
+            "current_placement_id": null
+          },
+          "ECHO-02": {
+            "code": "ECHO-02",
+            "compatible_segments": [
+              "S",
+              "T"
+            ],
+            "status": "in_stock",
+            "current_placement_id": null
+          }
+        },
+        "events": []
+      },
+      "corridor_events": [
+        {
+          "event_id": "COR-EV-0001",
+          "kind": "试用图签发",
+          "cell": 1,
+          "permit_id": "PERMIT-RESTORE-REVOKE",
+          "map_id": "MAP-RESTORE-REVOKE",
+          "signature": "1d41c4bba6f33619"
+        },
+        {
+          "event_id": "COR-EV-0002",
+          "kind": "准入签收",
+          "cell": 1,
+          "admission_id": "ADM-RESTORE-S-DOOR-ONLY",
+          "segment": "S",
+          "surface_id": "S-DOOR-101",
+          "owner": "甲户",
+          "signature": "ae027982fb0f06e1"
+        },
+        {
+          "event_id": "COR-EV-0003",
+          "kind": "准入撤销",
+          "cell": 2,
+          "admission_id": "ADM-RESTORE-S-DOOR-ONLY",
+          "reason": "单撤独立门面装法在S段的本次现场准入（发布史保持还原快照）"
+        }
+      ],
+      "audit": [
+        {
+          "finding": "admission_revoked",
+          "admission_id": "ADM-RESTORE-S-DOOR-ONLY",
+          "reason": "单撤独立门面装法在S段的本次现场准入（发布史保持还原快照）",
+          "cell": 2
+        }
+      ]
+    }
+  }
+]

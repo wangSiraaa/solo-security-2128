@@ -110,6 +110,83 @@ is now derivable. Corrections cannot undo it — the ledger only appends.
 
 ---
 
+## Corridor echo short-test boxes
+
+`privacy_desk/corridor.py` adds the physical trial layer for the corridor
+echo drill. It reuses the same public-constraint engine and models:
+
+* a signed `TrialMap` joining mailed/published receipt IDs, segment markers,
+  synthetic visitor-visible doorplates, public stickers and device-shell text;
+* separate `SiteAdmission` sign-offs for each segment/installation occasion;
+  an exact count used for an appointment ticket (`Booking`) is never an
+  on-site trial permission;
+* an `EquipmentRoom` with two box codes, attachment surfaces, owner consents,
+  stock state and by-code `出库 → 摆放 → 拆回 → 入库` traces;
+* one movable adsorption board (`shared_board`) and independent door-front
+  mounts (`independent_doors`); the board cannot be lifted until every box on
+  it has been retrieved;
+* the two prescribed S/T grid replays and the conflict → restore → revoke →
+  redo acceptance sequence.
+
+Run the deterministic end-to-end replay:
+
+```bash
+export PYTHONPATH=/workspace
+python3 examples/corridor_echo.py
+# or
+python3 -m privacy_desk.cli corridor-demo
+```
+
+The structured state is written to `corridor_echo_result.json`.
+
+The headline privacy wording is the same composition lesson in corridor form.
+With one already-mailed cross-group report
+
+```text
+全廊 {DP-S-101 甲, DP-S-102 乙, DP-T-201 丙}: exact count = 1
+```
+
+the proposed same-segment sticker
+
+```text
+S段同组 {DP-S-101, DP-S-102}: exact count = 1
+```
+
+would force `丙 / DP-T-201 = 0` (because the whole corridor count minus the
+S-group count is zero). The permit is therefore refused. The safe public
+sticker — and the same readable constraint on every device shell — is the
+truthful non-degenerate interval
+
+```text
+S段同组 {DP-S-101, DP-S-102}: count in [0, 1]
+```
+
+which leaves every protected household with both answers. If the unsafe exact
+sticker had already been mailed/posted, append-only history means the leak
+cannot be erased; the faithful response is an audit breach and a fresh
+restored/next-week replay using the safe range.
+
+The schedule replays verify:
+
+* **shared board:** both boxes are installed at S in cell 1, the S two-box
+  comparison runs in cell 2 (before cell 3), the board/boxes remain at S
+  through cell 5 and both boxes are removed before the board is lifted; T's
+  confirmed cell-4 single class is rescheduled to cell 6;
+* **independent doors:** ECHO-01 is installed at S in cell 1 and runs the
+  S one-box introduction in cell 2; S admission remains valid through cell 5;
+  at cell 4 the T admission is signed and ECHO-02 is installed at T for the
+  confirmed single class; ECHO-02 is removed in cell 4 and ECHO-01 in cell 5;
+  both classes run while S can only perform the one-box project.
+
+The acceptance replay also proves that adding the one cross-group mailed
+report invalidates the existing permit, restoring the saved publication
+history and revoking only the selected installation mode's admission blocks
+placement and produces a one-item `under_installed` deficit. Parameterized
+redos then change segment (`S→T`), paper history (none/cross-group exact) and
+box code (`ECHO-01/ECHO-02`).
+
+---
+
 ## Acceptance: re-enter a week with ≤ 8 households
 
 ```python
@@ -197,10 +274,14 @@ privacy_desk/
   booking.py     repair booking desk (exact receipts only, reschedule)
   session.py     persistent reviewer/worker hand-off (JSON)
   scenarios.py   every worked replay from the brief
+  corridor.py    corridor echo-box maps, permits, admissions, inventory/schedules
   cli.py         command-line peer
-tests/           unit + property tests
+tests/           unit + property tests (including test_corridor.py)
 run_tests.py     stdlib test runner (no pytest needed here)
 ```
+
+The corridor end-to-end script is `examples/corridor_echo.py`; it writes
+`corridor_echo_result.json`.
 
 ## Running tests
 
